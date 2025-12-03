@@ -1,0 +1,84 @@
+body{
+	background-color: #FDF1F1;
+	color: #800000;
+	font-family: helvetica, sans-serif;
+	margin-left: 50px;
+}
+h2{
+	font-size: 40px;
+}
+h1{
+	font-size: 50px;
+}
+p{
+	font-size: 30px;
+}
+.abc{
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+}
+footer{
+	display: flex;
+	justify-content: center;
+}
+.inputs{
+	font-size: 30px;
+}
+.cabec{
+	font-size: 30px;
+	display: flex;
+	flex-direction: row;
+}
+li{
+  display: inline-block;
+  padding: 4rem;
+}
+.destaque{
+	font-size: 50px;
+}
+.banner{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.bolo1{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-around;
+}
+.bolo2{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin-top: 20vh;
+	justify-content: space-around;
+}
+.bolo3{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-around;
+}
+.bolo4{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-around;
+}
+.lista{
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	justify-content: space-around;
+}
+.nome{
+	font-size: 50px;
+}
+.preco{
+	font-size: 30px;
+}
+.comprar{
+	font-size: 60px;
+}
